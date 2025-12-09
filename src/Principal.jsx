@@ -5,10 +5,10 @@ function Principal() {
                 {/* Fila superior: Título izquierda, Redes derecha */}
                 <div className="row mb-4">
                     <div className="col-md-6">
-                        <h1>Nombre de Carrera y materia</h1>
+                        <h1>Navidad fecha festiva</h1>
                     </div>
                     <div className="col-md-6 text-end">
-                        <h1>Enlace 2 redes sociales</h1>
+                        <h1>25 de diciembre 2025</h1>
                     </div>
                 </div>
                 
@@ -45,7 +45,7 @@ function Principal() {
                 </div>
             </div>
             <div>
-                <h1>Heydan Mateo Cuarite Gomez y 2025</h1>
+                <h1>Nombre: Heydan Mateo Cuarite Gomez CI:14303709 </h1>
             </div>
         </>
     );
